@@ -1,7 +1,19 @@
-h1 {color: blue;
-    font-size: 12px;
-   }
-div {background-color: yellow;
-     width: 200px;
-     height: 100px;
-    }
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: white; /* Makes text easy to read on dark backgrounds */
+}
+
+/* Page-specific backgrounds */
+body.page-1 {
+  background-color: red;
+}
+
+body.page-2 {
+  background-color: green;
+}
+
+body.page-3 {
+  background-color: blue;
+}
