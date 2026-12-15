@@ -6,7 +6,7 @@ body {
 }
 
 /* Page-specific backgrounds */
-body.page-1 {
+body.index-page {
   background-color: red;
 }
 
