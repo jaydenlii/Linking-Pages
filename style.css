@@ -17,3 +17,8 @@ body.page-2 {
 body.page-3 {
   background-color: blue;
 }
+
+/* Add your new border code here at the bottom */
+body.page-2 img {
+  border: 5px solid white;
+}
